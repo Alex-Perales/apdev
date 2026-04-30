@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — Alex Perales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ── fondo de toda la página ── */
+    html, body {
+      background: linear-gradient(160deg, #dcdce4 0%, #e8e8ee 55%, #d4d4dc 100%);
+      min-height: 100vh;
+    }
+
+    /* ── sección principal ── */
+    #contacto {
+      background: transparent !important;
+      color: #111 !important;
+      padding: 6rem 0 5rem;
+    }
+
+    /* eyebrow, títulos, lead */
+    #contacto .section-eyebrow span  { color: #888 !important; }
+    #contacto .section-title          { color: #111 !important; }
+    #contacto .section-lead           { color: #555 !important; }
+
+    /* info de contacto (WhatsApp, correo, ubicación) */
+    #contacto .contact-item-label { color: #888 !important; }
+    #contacto .contact-item-val   { color: #111 !important; }
+    #contacto .contact-icon {
+      background: #fff !important;
+      border: 1px solid rgba(0,0,0,.12) !important;
+      color: #444 !important;
+    }
+
+    /* tarjeta del formulario */
+    #contacto .contact-form {
+      background: #ffffff !important;
+      border-radius: 18px !important;
+      padding: 2.5rem !important;
+      box-shadow: 0 6px 32px rgba(0,0,0,.09) !important;
+      border: 1px solid rgba(0,0,0,.07) !important;
+    }
+
+    /* labels */
+    #contacto .form-field label { color: #555 !important; }
+
+    /* inputs, select, textarea */
+    #contacto .form-field input,
+    #contacto .form-field select,
+    #contacto .form-field textarea {
+      background: #f4f4f8 !important;
+      border: 1px solid rgba(0,0,0,.13) !important;
+      color: #111 !important;
+      border-radius: 8px !important;
+    }
+    #contacto .form-field input::placeholder,
+    #contacto .form-field textarea::placeholder { color: #aaa !important; }
+    #contacto .form-field input:focus,
+    #contacto .form-field select:focus,
+    #contacto .form-field textarea:focus {
+      border-color: var(--gold) !important;
+      background: #fff !important;
+    }
+
+    /* botón submit */
+    #contacto .form-submit {
+      background: #1a1a22 !important;
+      border-radius: 8px !important;
+      letter-spacing: .1em !important;
+    }
+    #contacto .form-submit:hover {
+      background: var(--gold) !important;
+      color: #111 !important;
+    }
+
+    /* nota inferior */
+    #contacto .form-note { color: #888 !important; }
+
+    /* nav activo */
+    .nav-active { color: var(--gold) !important; }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a class="nav-logo" href="index.html">Alex<em>.ap</em></a>
+  <ul class="nav-links">
+    <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+    <li><a href="index.html#servicios">Servicios</a></li>
+    <li><a href="index.html#como-funciona">Proceso</a></li>
+    <li><a href="index.html#faq">FAQ</a></li>
+    <li><a href="contacto.html" class="nav-active">Contacto</a></li>
+  </ul>
+  <a class="nav-cta" href="https://wa.me/51932611296?text=Hola%20Alex%2C%20quiero%20más%20información" target="_blank">Escribir</a>
+</nav>
+
+<!-- ── CONTACTO ── -->
+<section id="contacto">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-eyebrow"><span>Contacto</span></div>
+        <h2 class="section-title">Cuéntame sobre tu proyecto</h2>
+        <p class="section-lead">Completa el formulario o escríbeme directamente por WhatsApp. Te respondo rápido, sin rodeos.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-item-label">WhatsApp</div>
+              <div class="contact-item-val">+51 932 611 296</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-item-label">Correo</div>
+              <div class="contact-item-val">aalexperm@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-item-label">Ubicación</div>
+              <div class="contact-item-val">Lima, Perú — atiendo a nivel nacional</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fNombre">Nombre *</label>
+              <input id="fNombre" type="text" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-field">
+              <label for="fContacto">WhatsApp o correo *</label>
+              <input id="fContacto" type="text" placeholder="Tu WhatsApp o email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fNegocio">Negocio *</label>
+              <input id="fNegocio" type="text" placeholder="Nombre de tu negocio" required>
+            </div>
+            <div class="form-field">
+              <label for="fServicio">¿Qué necesitas? *</label>
+              <select id="fServicio" required>
+                <option value="Landing Page">Landing Page</option>
+                <option value="Aplicación Web">Aplicación Web</option>
+                <option value="Aplicación Móvil">Aplicación Móvil</option>
+                <option value="API / Backend">API / Backend</option>
+                <option value="Base de Datos">Base de Datos</option>
+                <option value="Consultoría">Consultoría</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="fMensaje">Cuéntame brevemente sobre tu proyecto</label>
+            <textarea id="fMensaje" placeholder="¿Qué ofreces? ¿Qué quieres lograr? No hace falta que sea perfecto."></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L.057 23.571a.75.75 0 0 0 .923.923l5.656-1.488A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.88 0-3.64-.511-5.151-1.4l-.36-.215-3.791.998.998-3.683-.235-.373A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            Solicitar orientación gratis →
+          </button>
+          <p class="form-note">Al enviar coordinamos una primera conversación por WhatsApp.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Alex<em>.ap</em></div>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/alex-perales" target="_blank" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://github.com/Alex-Perales" target="_blank" title="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+        <a href="https://instagram.com/absalon.ap" target="_blank" title="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="https://facebook.com/Alex%20Perales" target="_blank" title="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://wa.me/51932611296" target="_blank" title="WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L.057 23.571a.75.75 0 0 0 .923.923l5.656-1.488A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.88 0-3.64-.511-5.151-1.4l-.36-.215-3.791.998.998-3.683-.235-.373A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Alex Perales · Lima, Perú</div>
+      <div class="footer-tagline">Diseño &amp; Desarrollo · alex.ap</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ── WA FLOTANTE ── -->
+<a class="wa-float" href="https://wa.me/51932611296?text=Hola%20Alex%2C%20quiero%20más%20información" target="_blank" title="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L.057 23.571a.75.75 0 0 0 .923.923l5.656-1.488A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.88 0-3.64-.511-5.151-1.4l-.36-.215-3.791.998.998-3.683-.235-.373A9.953 9.953 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
